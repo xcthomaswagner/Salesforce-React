@@ -1,0 +1,14 @@
+{
+  "name": "@salesforce-b2b/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities for Salesforce B2B Commerce",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    "./auth": "./auth.js",
+    "./salesforceClient": "./salesforceClient.js",
+    "./logger": "./logger.js"
+  },
+  "dependencies": {}
+}
