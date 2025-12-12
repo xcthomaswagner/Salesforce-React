@@ -8,12 +8,11 @@
     "shared"
   ],
   "scripts": {
-    "dev": "concurrently \"npm run dev -w auth-framework\" \"npm run dev -w ecommerce-app\"",
-    "dev:auth": "npm run dev -w auth-framework",
+    "dev": "concurrently \"npm run dev -w salesforce-react-auth\" \"npm run dev -w ecommerce-app\"",
+    "dev:auth": "npm run dev -w salesforce-react-auth",
     "dev:ecommerce": "npm run dev -w ecommerce-app",
-    "build": "npm run build -w auth-framework && npm run build -w ecommerce-app",
-    "test": "npm run test -w auth-framework && npm run test -w ecommerce-app",
-    "install-all": "npm install && npm install -w auth-framework && npm install -w ecommerce-app"
+    "build": "npm run build -w salesforce-react-auth && npm run build -w ecommerce-app",
+    "test": "npm run test -w salesforce-react-auth && npm run test -w ecommerce-app"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"

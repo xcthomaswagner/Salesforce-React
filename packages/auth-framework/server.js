@@ -21,8 +21,8 @@ app.use(express.urlencoded({ extended: true }));
 
 // Salesforce Configuration
 const SF_CONFIG = {
-  clientId: 'YOUR_CLIENT_ID_HERE',
-  clientSecret: 'YOUR_CLIENT_SECRET_HERE',
+  clientId: process.env.SALESFORCE_CLIENT_ID,
+  clientSecret: process.env.SALESFORCE_CLIENT_SECRET,
   redirectUri: process.env.REDIRECT_URI || 'http://localhost:3001/callback',
   loginUrl: process.env.LOGIN_URL || 'https://test.salesforce.com', // Sandbox
   apiVersion: 'v59.0',

@@ -64,8 +64,8 @@ Salesforce (https://test.salesforce.com)
    ```
 
 2. Salesforce Connected App settings:
-   - Consumer Key: `YOUR_CLIENT_ID_HERE`
-   - Consumer Secret: `YOUR_CLIENT_SECRET_HERE`
+   - Consumer Key: (set in `.env` as `SALESFORCE_CLIENT_ID`)
+   - Consumer Secret: (set in `.env` as `SALESFORCE_CLIENT_SECRET`)
    - OAuth Settings: Only "Require Proof Key for Code Exchange" should be checked
    - Redirect URI: `http://localhost:3001/callback`
 
@@ -150,8 +150,8 @@ Salesforce (https://test.salesforce.com)
 | `QUICK_START_TESTING.md` | Created | Quick reference guide |
 
 ## Credentials (Salesforce Test)
-- **Consumer Key**: `YOUR_CLIENT_ID_HERE`
-- **Consumer Secret**: `YOUR_CLIENT_SECRET_HERE`
+- **Consumer Key**: Set in `.env` as `SALESFORCE_CLIENT_ID`
+- **Consumer Secret**: Set in `.env` as `SALESFORCE_CLIENT_SECRET`
 - **Sandbox URL**: `https://test.salesforce.com`
 - **Redirect URI**: `http://localhost:3001/callback`
 
